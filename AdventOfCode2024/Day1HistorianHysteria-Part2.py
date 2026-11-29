@@ -1,4 +1,4 @@
-workingFile = "Other Problems\AdventOfCode2024\locationIDs.txt"
+workingFile = "Other Problems\\AdventOfCode2024\\day1Input.txt"
 locationIdList = open(workingFile, "r")
 loopRange = 0
 
