@@ -2,7 +2,7 @@ redNosedReports = []
 redNosedReportsSplit = []
 unsafeLevels = 0
 
-with open("Other Problems\\AdventOfCode2024\\day2Input.txt", "r") as file:
+with open("AdventOfCode2024\\day2Input.txt", "r") as file:
   redNosedReports = file.readlines()
 
 
