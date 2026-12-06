@@ -35,10 +35,6 @@ for length in range(loopRange):
         factorCounter = factorCounter + 1
         combinedInt.append(firstNumList[length])
         combinedFactors.append(factorCounter)
-    # else:
-    #     if (firstNumList[r + 1] == secondNumList[r + 1]):
-    #         factorCounterParallel += 1
-    #         combinedFactors.append(factorCounterParallel)
 
 
 print(combinedInt)
