@@ -1,4 +1,4 @@
-instructions = []
+instructions = ""
 currentFloor = 0
 
 with open("AdventOfCode2015\\day1Input.txt", "r") as file:
