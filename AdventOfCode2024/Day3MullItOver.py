@@ -1,4 +1,4 @@
-workingFile = "Other Problems\\AdventOfCode2024\\day3Input.txt"
+workingFile = "AdventOfCode2024\\day3Input.txt"
 day3Input = open(workingFile, "r")
 loopRange = 0
 
