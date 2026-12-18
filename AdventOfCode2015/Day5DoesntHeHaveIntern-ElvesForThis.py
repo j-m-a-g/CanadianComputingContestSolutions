@@ -32,7 +32,7 @@ for a in range(len(lines)):
     if check in forbiddenStrings:
       safeStrings = False
 
-  if vowelCount >= 3 and twiceInRow == True and safeStrings == True:
+  if vowelCount >= 3 and twiceInRow and safeStrings:
     niceStrings += 1
 
 
